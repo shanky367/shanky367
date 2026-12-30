@@ -1,69 +1,88 @@
 <h1 align="center">Hi 👋, I'm Shankar Lonare</h1>
 
 <h3 align="center">
-🚀 Android (Kotlin) | Jetpack Compose | Flutter Developer | KMP/CMP  
+Principal Software Engineer<br/>
+Android (Kotlin) · Jetpack Compose · Flutter · KMP/CMP<br/>
+AI Engineering · Prompt Engineering
 </h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/shankar-lonare">
+  <a href="https://www.linkedin.com/in/shankarlonare">
     <img src="https://img.shields.io/badge/LinkedIn-Shankar%20Lonare-blue?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="mailto:shanky367@gmail.com">
     <img src="https://img.shields.io/badge/Email-shanky367@gmail.com-red?style=for-the-badge&logo=gmail" />
   </a>
-  <a href="https://shankar-lonare.github.io">
+  <a href="https://shanky367.github.io/shankarlonare.github.io/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=github" />
   </a>
 </p>
 
 ---
 
-## 👨‍💻 About Me  
+## 👨‍💻 About Me
 
-✨ Mobile Application Developer with **6+ years** of experience in building scalable apps.
+Principal Software Engineer with **8+ years** of experience building mobile applications with Kotlin, Jetpack Compose and Flutter. I focus on clean, reliable code, scalable user-focused products and solving real-world problems. I apply AI engineering and prompt engineering to mobile development, backed by an M.Tech in Computer Science and experience in Agile practices and software testing.
 
-🔥 Expert in Android (Kotlin + Jetpack Compose + KMP/CMM)
-
-🍏 Hands-on experience with iOS Development
-
-📱 Strong hands-on experience in Flutter & Dart
-
-☁️ Firebase Auth, Firestore, Push Notifications
-
-📊 Analytics Tracking + Flipper Debugging + Chukker
-
-📌 Expertise in CleverTap, MoEngage (User Engagement & Retention)
-
-🚀 Experience with AppsFlyer, GTM & Meta Events (Attribution & Marketing Analytics)
-
-🔐 Cloudflare Authentication for secure access control
-
-🛡️ Device Profiling & Security Monitoring for fraud prevention
-
-💻 Built Flutter POS Applications running on Linux-based POS Machines / Servers
-
-⚖️ Integrated Bluetooth & USB Weight Machines for real-time product measurement
-
-🖨️ Printer Integration for Bill / Invoice Generation in POS systems
-
-🏢 Worked on POS & SDK Integration Projects  
-
-📍 Bengaluru, India  
+📍 Bengaluru, India
 
 ---
 
-## 🛠️ Tech Stack  
+## 🤖 AI-Assisted Engineering
 
-### 📱 Mobile Development  
+- **AI engineering and prompt engineering** for mobile app development
+- Building mobile apps with **Claude, GitHub Copilot, GPT, Gemini, Codex and Antigravity**
+- **Image recognition** using offline, on-device LLM models
+
+---
+
+## 🏭 Domain Experience
+
+- **Airline and warehouse packing:** packing applications
+- **Warehouse operations:** operational workflow applications
+- **E-commerce and quick commerce:** customer-facing commerce products
+- **Delivery and logistics:** delivery and rider applications
+- **Retail POS:** Flutter POS systems on Linux
+- **Windows desktop:** desktop applications built with KMP
+
+---
+
+## 🧠 Core Expertise
+
+| Area | Skills |
+|---|---|
+| **Mobile** | Android (Kotlin), Jetpack Compose, KMP/CMP, Flutter & Dart, iOS (hands-on) |
+| **UI & Platforms** | Dynamic layout UI, Windows desktop apps (KMP), Linux POS (Flutter) |
+| **Cloud & Backend** | Firebase Auth, Firestore, Push Notifications, Supabase |
+| **Engagement & Attribution** | CleverTap, MoEngage, AppsFlyer, GTM, Meta Events |
+| **Security** | Cloudflare authentication, device profiling, security monitoring for fraud prevention |
+| **Hardware Integration** | Bluetooth, USB and Bluetooth weighing scales, printers, scanners, QR and barcode reading, SDK integration |
+| **Debugging & Quality** | Flipper, Chucker, analytics tracking, unit testing and TDD |
+
+---
+
+## 💼 Experience
+
+| Role | Company | Period |
+|---|---|---|
+| Principal Software Engineer | ------- | May 2026 – Present |
+| Senior Software Engineer 2 | KPN Fresh | Dec 2024 – May 2026 |
+| Senior Software Engineer | IBO | Jan 2024 – May 2026 |
+| Mobile Developer | Embitel Technologies | Jan 2022 – Jan 2024 |
+| Flutter Developer | Clientele Consultant | Jan 2021 – Jan 2022 |
+| Flutter Application Developer | The Kabadiwala | Nov 2019 – Jan 2021 |
+| Android Developer | XtraNet Technologies | Mar 2018 – Nov 2019 |
+| Android Developer | Appworks Technologies | Jan 2017 – Mar 2018 |
+
+---
+
+## 🛠️ Tech Stack
+
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-
----
-
-### ⚙️ Backend & Tools  
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Room](https://img.shields.io/badge/Room-00796B?style=for-the-badge)
 ![Retrofit](https://img.shields.io/badge/Retrofit-4CAF50?style=for-the-badge)
@@ -71,56 +90,39 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
 
+---
+
+## 🚀 Featured Projects
+
+| Project | Highlights |
+|---|---|
+| [Movie Filter App](https://github.com/shanky367/movie_filter_app) | Flutter, tag-based filtering, clean UI |
+| [News App](https://github.com/shanky367/NewsAppCompose) | Jetpack Compose, MVVM |
+| [ResearchAI](https://github.com/shanky367/researchAi) | Exploring AI + mobile integrations |
+| [TDD Approach Application](https://github.com/shanky367/tdd_approach_application) | Unit testing and best practices |
 
 ---
 
-## 🚀 Featured Projects  
+## 🎓 Education
 
-✅ **Movie Filter App (Flutter)**  
-🎬 Tag-based filtering with clean UI  
-🔗 Repo → https://github.com/shanky367/movie_filter_app  
+- **M.Tech, Computer Science**, University Institute of Technology, RGPV (2018 – 2020)
+- **Bachelor's Degree, Computer Science**, University Institute of Technology, RGPV (2011 – 2015)
 
----
+## 📜 Certifications
 
-✅ **News App (Jetpack Compose)**  
-📰 Modern Compose UI + MVVM  
-🔗 Repo → https://github.com/shanky367/NewsAppCompose  
-
----
-
-✅ **ResearchAI Project**  
-🤖 Exploring AI + Mobile integrations  
-🔗 Repo → https://github.com/shanky367/researchAi  
+- Kotlin Multiplatform
+- Flutter and Dart
+- Academy Accreditation: Generative AI Fundamentals
+- Python for Data Science and Machine Learning Bootcamp
+- Django REST Framework
 
 ---
 
-✅ **TDD Approach Application**  
-🧪 Demonstrating Unit Testing + Best Practices  
-🔗 Repo → https://github.com/shanky367/tdd_approach_application  
+## 🌍 Goals for 2027
 
----
-
-## 📈 Most Used Languages  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanky367&layout=compact&theme=tokyonight" height="150"/>
-</p>
-
----
-
-## 🌍 Connect With Me  
-
-📌 LinkedIn → https://linkedin.com/in/shankar-lonare  
-📧 Email → shanky367@gmail.com  
-🌐 Portfolio → [https://shankar-lonare.github.io  ](https://shanky367.github.io/shankar-lonare.github.io/)
-
----
-
-## ✨ Goals for 2026  
-
-✅ Build more open-source Android + Flutter apps  
-✅ Contribute to developer communities  
-✅ Work on scalable products with AI + Mobile  
+- Build more open-source Android and Flutter apps
+- Contribute to developer communities
+- Work on scalable products combining AI and mobile
 
 ---
 
