@@ -61,21 +61,6 @@ Principal Software Engineer with **8+ years** of experience building mobile appl
 
 ---
 
-## 💼 Experience
-
-| Role | Company | Period |
-|---|---|---|
-| Principal Software Engineer | ------- | May 2026 – Present |
-| Senior Software Engineer 2 | KPN Fresh | Dec 2024 – May 2026 |
-| Senior Software Engineer | IBO | Jan 2024 – May 2026 |
-| Mobile Developer | Embitel Technologies | Jan 2022 – Jan 2024 |
-| Flutter Developer | Clientele Consultant | Jan 2021 – Jan 2022 |
-| Flutter Application Developer | The Kabadiwala | Nov 2019 – Jan 2021 |
-| Android Developer | XtraNet Technologies | Mar 2018 – Nov 2019 |
-| Android Developer | Appworks Technologies | Jan 2017 – Mar 2018 |
-
----
-
 ## 🛠️ Tech Stack
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
